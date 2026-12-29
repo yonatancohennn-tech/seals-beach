@@ -14,6 +14,7 @@ Raise, dig and smooth the sand until it matches the model. You start with a doug
 ## Play
 
 - [Website](https://yonatancohennn-tech.github.io/seals-beach/en.html) with the trailer and soundtrack
+- [Trailer on YouTube](https://youtu.be/xIT2IoRlbUI)
 - [Install the test version](https://play.google.com/apps/testing/com.yonatancohen.sealsbeach3d) after [joining the tester group](https://groups.google.com/g/yonatan-android-testers)
 
 This repository holds the game’s website. By Yonatan Cohen.
